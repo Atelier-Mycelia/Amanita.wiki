@@ -35,3 +35,6 @@ One much more flexible than the old one. Out of the box, it will support saving 
 
 The current working name of this save sys: Marasmius.
 
+# Gamepad-Friendliness
+Built-in UI features such as Menus are now gamepad-friendly; even comes with stuff preconfigured! You can now easily make a visual novel that won't break the gamepad-functionality when you click outside a dialogue choice or box.
+
