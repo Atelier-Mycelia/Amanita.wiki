@@ -1,0 +1,2 @@
+- The Flowchart Window, when representing a different Flowchart than the one it did before, doesn't always update the Variables Panel
+  - Workaround: Close and reopen the Flowchart Window
